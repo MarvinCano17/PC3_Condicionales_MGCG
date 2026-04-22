@@ -1,0 +1,14 @@
+#Marvin Cano
+#Condicioanles en python
+
+#Solicitamos la opcion elegida
+opcion = int(input("Elige el número de la bebida que deseas: "))
+
+if opcion == 1:
+    print("Has elegido Café.")
+elif opcion == 2:
+    print("Has elegido Té.")
+elif opcion == 3:
+    print("Has elegido Chocolate caliente.")
+else:
+    print("Opción no válida.")
